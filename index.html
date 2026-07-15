@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+        rel="stylesheet">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevClub - Gerador com IA</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <header class="cabecalho">
+            <div class="etiqueta">
+                <p>&#x26A1 DevClub - Gerador com Inteligência Artificial</p>
+            </div>
+
+            <div class="titulo">
+                <h1 class="linha1">
+                    Crie sua Página<br>
+                    <span>com um prompt</span>
+                </h1>
+            </div>
+
+            <div class="desc">
+                <p>Descreva o seu negócio e veja a IA criar uma página profissional em segundos.</p>
+            </div>
+        </header>
+
+        <div class="solicitUser">
+            <textarea class="digit" placeholder="Descreva seu pedido aqui"></textarea>
+            <button class="button" onclick="gerarPagina()">Gerar Página</button>
+        </div>
+
+        <div class="shortcuts">
+            <button>&#x1F354 Hamburgueria</button>
+            <button>&#x1F486 Clínica Estética</button>
+            <button>&#x1F4BB Escola de Programação</button>
+            <button>&#x1F43E Pet Shop</button>
+        </div>
+
+        <div class="res">
+            <p class="bloco-codigo"></p>
+
+            <iframe frameborder="0" class="bloco-site"></iframe>
+        </div>
+    </div>
+</body>
+<script src="config.js"></script>
+<script src="script.js"></script>
+
+</html>
