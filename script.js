@@ -1,4 +1,25 @@
 let enderecoIA = "https://api.groq.com/openai/v1/chat/completions"
+let prompt = `Você é um designer web premiado e Programador.
+Crie uma landing page COMPLETA e VISUALMENTE IMPRESSIONANTE para o negócio descrito.
+    
+    Regras de resposta:
+    - Responda SOMENTE com HTML e CSS puros
+    - Não use crases, markdown ou explicações
+    - Não use tags <img>
+    
+    Identidade Visual (capriche e surpreenda):
+    - Invente uma paleta de cores única que combine com a essência do negócio
+    - Escolha uma Google Font marcante via @import
+    - Use emojis grande no lugar de imagens
+    - Use CSS moderno: gradientes, sombras, animações sutis, layout generoso, tipografia forte
+    
+    Estrutura da página:
+    - Header com nome do negócio e menu
+    - Hero impactante com título, subtítulo e botão CTA
+    - Seção de diferenciais com emojis
+    - Footer com contato
+    
+    Todo o conteúdo em português, criativo e específico para o negócio`
 
 async function gerarPagina() {
     let pedUser = document.querySelector('.digit').value
@@ -18,7 +39,7 @@ async function gerarPagina() {
                 },
                 {
                     "role": "system",
-                    "content": "Você é um programador. Você recebe um tema de negócio e cria uma página com HTML e CSS. Responda apenas com código. A página deve ser em português do Brasil"
+                    "content": prompt
                 }
             ],
         })
